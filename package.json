@@ -1,0 +1,14 @@
+{
+  "name": "museigen-reconciler",
+  "version": "1.0.0",
+  "description": "Reconciles messy entity records into one grounded profile per entity, exposed over HTTP.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,139 @@
+{
+    "_meta": {
+        "artefact": "Museigen take-home dataset",
+        "version": "1.1",
+        "note": "These records are deliberately messy. Some may disagree, repeat, or be malformed. That is intentional and part of the exercise."
+    },
+    "records": [
+        {
+            "record_id": "R-001",
+            "entity_id": "E1",
+            "entity_name": "Northwind Logistics",
+            "source_id": "S-OFF-1",
+            "source_tier": 1,
+            "observed_at": "2026-05-02T09:00:00Z",
+            "status": "active",
+            "note": "Routine compliance review completed. No outstanding actions."
+        },
+        {
+            "record_id": "R-002",
+            "entity_id": "E1",
+            "entity_name": "Northwind Logistics",
+            "source_id": "S-NEWS-7",
+            "source_tier": 3,
+            "observed_at": "2026-06-10T14:30:00Z",
+            "status": "flagged",
+            "note": "Local outlet reports a payment dispute with a supplier; the company has not commented."
+        },
+        {
+            "record_id": "R-003",
+            "entity_id": "E2",
+            "entity_name": "Vega Components",
+            "source_id": "S-OFF-2",
+            "source_tier": 1,
+            "observed_at": "2026-04-15T11:00:00Z",
+            "status": "active",
+            "note": "Annual filing on record. Operations normal."
+        },
+        {
+            "record_id": "R-004",
+            "entity_id": "E2b",
+            "entity_name": "Vega Components Pvt Ltd",
+            "source_id": "S-VER-3",
+            "source_tier": 2,
+            "observed_at": "2026-06-01T08:20:00Z",
+            "status": "active",
+            "note": "Vendor onboarding verified. All documents in order."
+        },
+        {
+            "record_id": "R-005",
+            "entity_id": "E3",
+            "entity_name": "Helios Foods",
+            "source_id": "S-OFF-3",
+            "source_tier": 1,
+            "observed_at": "2026-05-20T10:10:00Z",
+            "status": "active",
+            "note": "Inspection passed."
+        },
+        {
+            "record_id": "R-006",
+            "entity_id": "E3",
+            "entity_name": "Helios Foods",
+            "source_id": "S-VER-2",
+            "source_tier": 2,
+            "observed_at": "2026-05-22T16:45:00Z",
+            "status": "flagged",
+            "note": "Internal audit notes a recurring delay in remediation of a prior finding; the issue remains open."
+        },
+        {
+            "record_id": "R-007",
+            "entity_id": "E4",
+            "entity_name": "Cobalt Mining",
+            "source_id": "S-OFF-4",
+            "source_tier": 1,
+            "observed_at": "2026-06-05T13:00:00Z",
+            "status": "flagged",
+            "note": "Site visit completed; all previously raised concerns resolved and closed."
+        },
+        {
+            "record_id": "R-008",
+            "entity_id": "E5",
+            "entity_name": "Delta Pharma",
+            "source_id": "S-VER-4",
+            "source_tier": 2,
+            "observed_at": "2026-06-08T09:30:00Z",
+            "status": "active",
+            "note": "Quarterly update received. Nothing further to report."
+        },
+        {
+            "record_id": "R-009",
+            "entity_id": "E6",
+            "entity_name": "Orion Textiles",
+            "source_id": "S-OFF-5",
+            "source_tier": 1,
+            "observed_at": "2026-05-30T12:00:00Z",
+            "status": "unknown",
+            "note": ""
+        },
+        {
+            "record_id": "R-010",
+            "entity_id": null,
+            "entity_name": "",
+            "source_id": "S-???",
+            "source_tier": "two",
+            "observed_at": "not-a-date",
+            "status": "ACTIVE ",
+            "note": null
+        },
+        {
+            "record_id": "R-011",
+            "entity_id": "E5",
+            "entity_name": "Delta Pharma",
+            "source_id": "S-OFF-6",
+            "source_tier": 1,
+            "observed_at": "2026-03-01T09:00:00Z",
+            "status": "active",
+            "note": "Licence renewed."
+        },
+        {
+            "record_id": "R-012",
+            "entity_id": "E3",
+            "entity_name": "Helios Foods",
+            "source_id": "S-OFF-3",
+            "source_tier": 1,
+            "observed_at": "2026-05-20T10:10:00Z",
+            "status": "active",
+            "note": "Inspection passed."
+        },
+        {
+            "record_id": "R-013",
+            "entity_id": "E7",
+            "entity_name": "Quasar Energy",
+            "source_id": "S-OFF-7",
+            "source_tier": 1,
+            "observed_at": "2026-06-12T10:00:00Z",
+            "status": "active",
+            "note": "Outstanding safety violation recorded at the main site; corrective action still pending."
+        }
+    ]
+}

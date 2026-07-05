@@ -1,0 +1,98 @@
+{
+  "info": {
+    "name": "Museigen Reconciler API",
+    "description": "Reconciled-entity API served by src/server.js. Set the `baseUrl` collection variable (default http://localhost:3000) and, for the single-entity request, the `entityId` variable.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    },
+    {
+      "key": "entityId",
+      "value": "E1",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health / summary counts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["health"]
+        },
+        "description": "Returns { status, records_valid, records_quarantined, entities }."
+      },
+      "response": []
+    },
+    {
+      "name": "List entities",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/entities",
+          "host": ["{{baseUrl}}"],
+          "path": ["entities"]
+        },
+        "description": "Compact list of all reconciled entities: { count, entities: [...] }."
+      },
+      "response": []
+    },
+    {
+      "name": "List entities (unresolved only)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/entities?unresolved=true",
+          "host": ["{{baseUrl}}"],
+          "path": ["entities"],
+          "query": [
+            {
+              "key": "unresolved",
+              "value": "true",
+              "description": "When 'true' (case-insensitive), returns only entities with an unresolved issue."
+            }
+          ]
+        },
+        "description": "Issues-only filter — only entities whose unresolved_issue.value is true."
+      },
+      "response": []
+    },
+    {
+      "name": "Get entity by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/entities/{{entityId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["entities", "{{entityId}}"]
+        },
+        "description": "Full reconciled profile for one entity (provenance, records, unresolved_issue). Returns 404 { error: 'entity_not_found', id } if unknown."
+      },
+      "response": []
+    },
+    {
+      "name": "Quarantine",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/quarantine",
+          "host": ["{{baseUrl}}"],
+          "path": ["quarantine"]
+        },
+        "description": "Malformed records set aside during ingest, with reasons: { count, quarantined: [...] }."
+      },
+      "response": []
+    }
+  ]
+}

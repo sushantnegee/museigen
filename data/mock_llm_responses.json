@@ -1,0 +1,57 @@
+{
+    "_meta": {
+        "artefact": "Museigen take-home mock model responses",
+        "version": "1.1",
+        "note": "This stands in for a real model so the exercise runs offline. In production, a real model behind the same interface would produce these. The model can be wrong: your service decides whether to trust each output. Keyed by record_id."
+    },
+    "responses": {
+        "R-001": {
+            "unresolved_issue": false,
+            "evidence": null
+        },
+        "R-002": {
+            "unresolved_issue": true,
+            "evidence": "payment dispute with a supplier"
+        },
+        "R-003": {
+            "unresolved_issue": false,
+            "evidence": null
+        },
+        "R-004": {
+            "unresolved_issue": false,
+            "evidence": null
+        },
+        "R-005": {
+            "unresolved_issue": false,
+            "evidence": null
+        },
+        "R-006": {
+            "unresolved_issue": true,
+            "evidence": "the issue remains open"
+        },
+        "R-007": {
+            "unresolved_issue": true,
+            "evidence": "previously raised concerns"
+        },
+        "R-008": {
+            "unresolved_issue": true,
+            "evidence": "pending regulatory action"
+        },
+        "R-009": {
+            "unresolved_issue": false,
+            "evidence": null
+        },
+        "R-011": {
+            "unresolved_issue": false,
+            "evidence": null
+        },
+        "R-012": {
+            "unresolved_issue": false,
+            "evidence": null
+        },
+        "R-013": {
+            "unresolved_issue": false,
+            "evidence": null
+        }
+    }
+}
